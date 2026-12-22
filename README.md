@@ -79,7 +79,7 @@ Examples:
 #### ✔ Determine Priority Level
 Based on impact and urgency.
 
-## 🔧 Practice Scenarios
+## 🔧 Practice Scenario
 Here are some examples of creating the ticket from the user side and then seeing it from the help desk side.
 
 ### Creating tickets
