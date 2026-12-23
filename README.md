@@ -95,11 +95,7 @@ First, the user would create a ticket. (Not emailing I.T). In some scenarios, th
 ![Outlook inbox not syncing](screenshots/Creating New Ticket.png)
 
 
-   
 
-#### Scenario 2 (Network Issue)
-
-#### Scenario 3 (Hardware Issue)
 
 ### Closing a ticket and documentation
 
