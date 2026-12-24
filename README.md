@@ -85,6 +85,8 @@ Here are some examples of creating the ticket from the user side and then seeing
 ### Creating tickets
 First, the user would create a ticket. (Not emailing I.T). In some scenarios, they could also call IT before or after creating a ticket. Then they would easily fill in the blanks based on their issue. 
 
+![Creating New Ticket](screenshots/Creating%20New%20Ticket.png)
+
 #### Scenario (Email Issue)
  - **Contact:** In this scenario, she put her email. In other ticketing systems, it could use the employee's information from Active Directory.
  - **Summary:** Usually the title of the ticket that the IT people see. In this scenario, it's numbered, but usually ticket systems will automatically do it.
@@ -92,6 +94,8 @@ First, the user would create a ticket. (Not emailing I.T). In some scenarios, th
  - **Assignee:** Picks the person who resolves her ticket. For those who work in teams, ticketing systems usually allow the IT person to pick their tickets.
  - **Priority:** She picks what she thinks is the priority for this issue. For her this is high because it directly impacts her work in a major way.
  - **Category:** Just choosing what this issue falls under
+
+
 ![Filling in Ticket](screenshots/Filling%20in%20Ticket.png)
 
 
