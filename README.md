@@ -104,15 +104,20 @@ First, the user would create a ticket. (Not emailing I.T). In some scenarios, th
 ### Closing a ticket and documentation
 For this scenario, this was the troubleshooting process I used, but most importantly, how to close the ticket after the issue is resolved.
 
-**Process Summary**
+#### Process Summary
 The technician reviewed the ticket, updated the status to In Progress, and performed standard email troubleshooting. After confirming the missing client emails were visible in Outlook on the Web (OWA), the desktop Outlook client was found to be set to Work Offline mode. Work Offline was toggled off under the Send / Receive tab, a manual sync was run, and all steps were documented in Spiceworks. Once Sarah verified that her inbox was up to date and syncing properly, the ticket was updated to Resolved and then officially closed after she confirmed everything was working as expected.
 
-**Closing the ticket**
+#### Closing the ticket
 
 In Spiceworks, the notes made for a ticket are under the comments. Changing the default public comment to an internal note. 
 
 ![Internal Note](screenshots/Internal%20Note.png)
 
+Then in this scenario, the ticket can be closed. It also gives the option to merge, clone or pause the ticket.
+
+![Closing Ticket](screenshots/Closing%20Ticket.png)
+
 ## 📚 Resources
+- [Create a free Spiceworks account](https://accounts.spiceworks.com/join/)
 
 ---
