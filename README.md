@@ -92,7 +92,7 @@ First, the user would create a ticket. (Not emailing I.T). In some scenarios, th
  - **Assignee:** Picks the person who resolves her ticket. For those who work in teams, ticketing systems usually allow the IT person to pick their tickets.
  - **Priority:** She picks what she thinks is the priority for this issue. For her this is high because it directly impacts her work in a major way.
  - **Category:** Just choosing what this issue falls under
-![Filling In Ticket](screenshots/Filling%20In%20Ticket.png)
+![Filling in Ticket](screenshots/Filling%20in%20Ticket.png)
 
 
 
